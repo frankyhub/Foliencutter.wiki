@@ -38,12 +38,12 @@ Mit dem Auswahl Werkzeug (Pfeiltaste links oben) oder der  S  -Taste kann man mi
 
 ### Mit anderen Werkzeugen lassen sich auch Ellipsen, Sterne und Spiralen erstellen:
 
-![Bild](/Foliencutter/pic/02inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/02inkscape.png)
 
 ### Bewegen, Größe ändern, Drehen
 Das am häufigsten verwendete Werkzeug in Inkscape ist das Auswahlwerkzeug. Klicke den obersten Knopf (mit dem Pfeil) in der Werkzeugleiste, oder das S. Nun kannst du jedes Objekt auf der Seite auswählen.
 
-![Bild](pic/03inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/03inkscape.png)
 
 Du siehst jetzt acht pfeilförmige Anfasser um das markierte Objekt. Jetzt hast du mehrere Möglichkeiten:
 - Verschieben des Objekts durch Ziehen mit gedrückter  linker Maus  -Taste. Drücke gleichzeitig  Strg  -Taste, um die Bewegung auf horizontale oder vertikale Richtung zu beschränken.
@@ -53,17 +53,17 @@ Nun klicke noch einmal auf das Rechteck. Die Anfasser sehen jetzt anders aus. Je
 - Drehen des Objektes durch Klicken und Ziehen an den Eck-Anfassern. Zum stufenweisen Drehen in Schritten von 15° halte  Strg   gedrückt. Verschiebe das Kreuz in der Mitte, um den Drehmittelpunkt festzulegen.
 Verändere die Form des Objekts durch Klicken und Ziehen an den Anfassern an den Längsseiten. Der aktuelle Scher-Winkel wird unten in der Taskleiste angezeigt.
 
-![Bild](pic/04inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/04inkscape.png)
 
 Wenn das Auswahlwerkzeug aktiv ist und ein oder mehrere Objekte ausgewählt sind, kann man auch die Eingabefelder in der Werkzeugeinstellungsleiste über der Arbeitsfläche benutzen, um genaue Werte für die Koordinaten (X und Y) und die Größe (B und H) einzugeben.
 
-![Bild](pic/05inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/05inkscape.png)
 
 ### Mehrfachauswahl
 Man kann mehrere Objekte gleichzeitig durch  Umschalt  +  linke Maus  -Taste, oder durch Ziehen um die Objekte herum auswählen. Letzteres wird Gummibandauswahl genannt. Das Auswahlwerkzeug erzeugt das 
 Gummiband durch Ziehen über einem leeren Teil der Seite, aber immer auch, wenn vor dem Ziehen die  Umschalt  -Taste gedrückt wird. Übe das, indem du drei Formen markierst:
 
-![Bild](pic/06inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/06inkscape.png)
 
 Jedes einzelne Objekt einer Auswahl zeigt einen Objektrahmen - normalerweise einen gestrichelten, rechteckigen Rahmen. So kann man ganz einfach sehen, was ausgewählt ist und was nicht.
 
@@ -77,12 +77,12 @@ Um eine Gruppe zu erzeugen, wählt man ein oder mehrere Objekte aus und drückt 
 Diese Funktionen finden sich auch im Kontextmenü, öffne es mit einem  Maus Rechtsklick  , dem Menü Objekt und der Befehlsleiste. Gruppierungen können selbst auch gruppiert werden, wie jedes andere Objekt auch.
 Solche verschachtelten Gruppierungen können beliebig tief weitergeführt werden. Einmaliges drücken der  Strg  +  linke Maus  -Taste hebt nur die letzte Gruppierung einer ausgewählten Gruppe auf.
 
-![Bild](pic/07inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/07inkscape.png)
 
 ### Füllung und Kontur
 Die wohl einfachste Möglichkeit, wie man ein Objekt einfärben kann, ist, es auszuwählen und dann auf eines der Farbmuster, also eines der farbigen Kästchen unterhalb der Arbeitsfläche, zu klicken. Dies ändert die Füllfarbe.
 
-![Bild](pic/08inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/08inkscape.png)
 
 
 Alternativ kann der "Füllung und Kontur" vom Ansicht-Menü aus geöffnet werden oder mittels  Umschalt  +  Strg  +  F  -Taste.
@@ -91,7 +91,7 @@ Mit den Knöpfen direkt unter dem Reiter kann man die Füllungsart verändern: d
 
 Weiter unten sieht man verschiedene Farbwahlmöglichkeiten. Jede hat einen eigenen Reiter: RGB, HSL, CMYK und Farbrad. Wahrscheinlich am praktischsten ist das Farbrad, bei dem man das Dreieck verdrehen kann, um den Farbton zu wählen und dann die gewünschte Helligkeit im Dreieck auswählt. Alle Farbwähler besitzen einen Schieberegler beschriftet mit "A", um den Alpha-Kanal (die Deckkraft) der ausgewählten Farbe einzustellen.
 
-![Bild](pic/09inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/09inkscape.png)
 
 Immer, wenn du ein Objekt auswählst, zeigt der Farbwähler dessen aktuelle Farbe und Kontur. Bei mehr als einem markierten Objekt wird die Durchschnittsfarbe angezeigt.
 
@@ -107,11 +107,11 @@ Es öffnet sich der Texteditor für die Eingabe des Textes. Mit betätigen des K
 Projekt ein und klicke dann auf [Anwenden]. Mit einem Klick auf [Als Standard festlegen] werden alle ab jetzt angelegten Textobjete diese Einstellung übernehmen.
 
 
-![Bild](pic/10inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/10inkscape.png)
 
 Alternativ kann man in der linken Werkzeugleiste das Textwerkzeug auswählen und an die Stelle des Arbeitsbereichs klicken, wo man den Text hinzufügen möchte.
 
-![Bild](pic/11inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/11inkscape.png)
 
 Textobjekte können wie jedes andere Objekt auch mit Farben versehen und beliebig skaliert werden. Für weitere Textobjekte wähle wieder das Textwerkzeug in der Werkzeugleiste aus und klicke danach an die jeweils gewünschte Position für den Text im Arbeitsbereich. Durch einen Doppelklick auf ein Textobjekt kannst du den enthaltenen Text bearbeiten. Um Textobjekte mit anderen Objekten zusammenzuführen, musst du diese in Pfade konvertieren. Markiere hierzu den Text und klicke auf [Pfad] [Objekt in Pfad umwandeln]. Danach kann der Text nicht mehr bearbeitet werden.
 
@@ -126,14 +126,14 @@ Inkscape bietet die Möglichkeit, Textzeilen in eine gewüschte Form zu bringen,
 + Menü: Text, Text an Pfad ausrichten.
 + Kreis markieren und Text in die gewünschte Lage drehen.
 
-![Bild](pic/12inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/12inkscape.png)
 
 + Ggf. den Kreis markieren und mit der unteren Markierung in ein Oval biegen.
 + Einen Buchstaben markieren.
 + Es erscheint automatisch die Symbolleiste zum Formatieren von Texten.
 + Jetzt den Text markieren und Zeichenabstand, Wortabstand und Unterschneidungen einstellen.
 
-![Bild](pic/13inkscape.png)
+![Bild]https://github.com/frankyhub/Foliencutter/blob/main/(pic/13inkscape.png)
 
 + Wenn der Text ok ist, Text in Pfade umwandeln und den Kreis oder das Oval löschen.
 
@@ -154,7 +154,7 @@ Inkscape bietet die Möglichkeit, eine Stempelvorlage zu erstellen, die z. B. au
 + Mit "G=100, L=45 und Modus Füllen" lasern.
 + Stempel-Vorschau in LightBurn:
 
-![Bild](pic/15inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/15inkscape.png)
 
 
 ### Vektorisieren von Rastergrafiken
@@ -163,7 +163,7 @@ Inkscape beinhaltet ein Werkzeug, mit dem sich ein Bitmap-Bild in ein Pfad-Eleme
 Lade oder importiere das Bild, das du vektorisieren willst mit "Datei + Impotieren" und betästige mit "Öffnen".
 Die Grundeinstellungen können mit OK übernommen werdenn.
 
-![Bild](pic/16inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/16inkscape.png)
 
 Das Bitmap wird geladen:
 
@@ -175,23 +175,23 @@ Das Bitmap markieren und mit "Pfad Bitmap nachzeichnen" oder mit  Umschalt  +  A
 
 Wenn wir den "Aktualisieren-Button" betätigen wird die Vorschau geladen.
 
-![Bild](pic/19inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/19inkscape.png)
 
 Wir können jetzt den Helligkeitsschwellwert optimieren und ggf. das Bitmap invertieren. Nach betätigen des "Anwenden" Buttons wird die Ansicht aktualisiert.
 
-![Bild](pic/20inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/20inkscape.png)
 
 Wenn wir jetzt in das Zeichnen-Fenster wechseln, sehen wir das Bitmap und die vektorisierte Grafik.
 
-![Bild](pic/21inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/21inkscape.png)
 
 Wählen wir jetzt das "Bearbeiten der Knoten" Werkzeug aus oder betätigen die  N  -Taste, können wir die Pfade bearbeiten oder die Vektor-Grafik speichen und in andere Programme (Lightburn, Easy Cut Studio...) importieren.
 
-![Bild](pic/22inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/22inkscape.png)
 
 Wenn die Füllung entfernt wird, sieht man den Umriss der Zeichnung.
 
-![Bild](pic/23inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/23inkscape.png)
 
 ### KiCAD-Vorlage mit Inkscape erstellen
 
@@ -202,19 +202,19 @@ Die Inkscape Erweiterung Svg2Shenzhen von github oder der Inkscape.org Seite lad
 
 Der Ordner für Erweiterungen kann über das Menü "Bearbeiten" -> "Einstellungen" abgefragt werden.
 
-![Bild](pic/24inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/24inkscape.png)
 
 Inkscape neu starten.
 
 Nach der Installation von "Svg2Shenzhen" ist unter "Erweiterungen" der Menüpunkt "Svg2Shenzhen" zu sehen.
 
-![Bild](pic/25inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/25inkscape.png)
 
 Jetzt kann in Inkscape mit dem Erstellen der KiCAD-Vorlage begonnen werden.
 
 Das gewünschte Bild in Inkscape importieren. In diesem Beispiel wird ein Geist verwendet.
 
-![Bild](pic/17inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/17inkscape.png)
 
 Das importierte Bild markieren und im Menü "Pfad" -> "Bitmap nachzeichnen..." wählen.
 
@@ -222,7 +222,7 @@ Den Helligkeitsschwellwert entsprechend den untensthenden Bild einstellen und ak
 
 Mit OK bestätigen und das Fenster schließen.
 
-![Bild](pic/27inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/27inkscape.png)
 
 Das erstellte Bitmap wird die Front-Ansicht der Platine.
 
@@ -231,19 +231,19 @@ Jetzt wird der Platinen-Umriss erzeugt und der Schritt "Pfad" -> "Bitmap nachzei
 Dabei verändern wir die Einstellung "Helligkeitsschwellwert" so, dass der gesamte Umriss zu sehen ist.
 
 
-![Bild](pic/28inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/28inkscape.png)
 
 
 Beim Umriss mit "Füllung und Kontur" die Füllung deaktivieren.
 
-![Bild](pic/29inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/29inkscape.png)
 
 
 Mit dem Pfadwerkzeug das Gesicht im zweiten Bitmap löschen, es bleibt nur der Umriss übrig.
 
 Wir haben jetzt den Geist als Kontur (Umriss) und als Bitmap (Frontansicht der Platine).
 
-![Bild](pic/30inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/30inkscape.png)
 
 Die Datei wird jetzt gespeichert.
 
@@ -251,7 +251,7 @@ Im Menü "Erweiterungen" -> "Svg2Shenzhen" "1. Prepare Document..." auswählen u
 
 Die Haken bei den Layer "F.SilkS" und "Edge.Cuts" auswählen und mit "Anwenden" bestätigen.
 
-![Bild](pic/31inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/31inkscape.png)
 
 Das Fenster schließen. Es wurden die beiden gewählten Ebenen "F.SilkS" und "Edge.Cuts" erzeugt.
 
@@ -262,7 +262,7 @@ Die Frontansicht der Platine markieren und mit einem Rechtsklick der Maus in die
 Die Frontansicht und den Umriss übereinander legen und in den mit Svg2Shenzhen erzeugten Rahmen verschieben.
 
 
-![Bild](pic/32inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/32inkscape.png)
 
 Zur Kontrolle können die Ebenen ein- und ausgeblendet werden.
 
@@ -270,15 +270,15 @@ Im Menü "Erweiterungen" -> "Svg2Shenzhen" "2. Export to KiCAD..." auswählen un
 
 Mit "Anwenden" bestätigen.
 
-![Bild](pic/33inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/33inkscape.png)
 
 Im Export-Pfad die PCB-Layout-Datei öffnen.
 
-![Bild](pic/34inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/34inkscape.png)
 
 Mit "Alt+3" kann das Layout kontrolliert werden.
 
-![Bild](pic/35inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/35inkscape.png)
 
 Schlusswort
 Dies ist das Ende des Grundlagen-Tutorials. Das waren längst noch nicht alle Funktionen in Inkscape, aber mit den hier vermittelten Techniken kannst du schon einfache, aber nützliche Grafiken erstellen. Um kompliziertere Techniken zu erlernen, schaust du dir die Tutorials auf der Inkscape Internet-Seite an.
