@@ -133,7 +133,7 @@ Inkscape bietet die Möglichkeit, Textzeilen in eine gewüschte Form zu bringen,
 + Es erscheint automatisch die Symbolleiste zum Formatieren von Texten.
 + Jetzt den Text markieren und Zeichenabstand, Wortabstand und Unterschneidungen einstellen.
 
-![Bild]https://github.com/frankyhub/Foliencutter/blob/main/(pic/13inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/(pic/13inkscape.png)
 
 + Wenn der Text ok ist, Text in Pfade umwandeln und den Kreis oder das Oval löschen.
 
@@ -167,11 +167,11 @@ Die Grundeinstellungen können mit OK übernommen werdenn.
 
 Das Bitmap wird geladen:
 
-![Bild](pic/17inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/17inkscape.png)
 
 Das Bitmap markieren und mit "Pfad Bitmap nachzeichnen" oder mit  Umschalt  +  Alt  +  B  -Taste das Fenster Bitmap nachzeichnen öffnen.
 
-![Bild](pic/18inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/18inkscape.png)
 
 Wenn wir den "Aktualisieren-Button" betätigen wird die Vorschau geladen.
 
