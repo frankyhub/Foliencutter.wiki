@@ -133,11 +133,11 @@ Inkscape bietet die Möglichkeit, Textzeilen in eine gewüschte Form zu bringen,
 + Es erscheint automatisch die Symbolleiste zum Formatieren von Texten.
 + Jetzt den Text markieren und Zeichenabstand, Wortabstand und Unterschneidungen einstellen.
 
-![Bild](https://github.com/frankyhub/Foliencutter/blob/main/(pic/13inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/13inkscape.png)
 
 + Wenn der Text ok ist, Text in Pfade umwandeln und den Kreis oder das Oval löschen.
 
-![Bild](pic/14inkscape.png)
+![Bild](https://github.com/frankyhub/Foliencutter/blob/main/pic/14inkscape.png)
 
 
 ### Eine Stempelvorlage erstellen
