@@ -32,7 +32,8 @@ Die senkrechte Werkzeugleiste auf der rechten Seite zeigt Werkzeuge zum position
 Nun ist es Zeit, ein paar Formen zu erstellen! Klicke auf das Rechteckwerkzeug in der Werkzeugleiste auf der linken Seite oder die  R  -Taste und zeichne Rechtecke. Mit  Steuerung  +  Z   können Aktionen rückgängig gemacht werden.
 Mit dem Auswahl Werkzeug (Pfeiltaste links oben) oder der  S  -Taste kann man mit gedrückter linker Maustaste einen Rahmen um seine Objekte ziehen und mit der  Entf  -Taste wieder löschen.
 
-![Bild](/../../pic/01inkscape.png)
+![Bild](/../pic/01inkscape.png)
+
         https://github.com/frankyhub/Foliencutter/blob/main/pic/01inkscape.png
 
 ### Mit anderen Werkzeugen lassen sich auch Ellipsen, Sterne und Spiralen erstellen:
