@@ -37,7 +37,7 @@ Mit dem Auswahl Werkzeug (Pfeiltaste links oben) oder der  S  -Taste kann man mi
 
 ### Mit anderen Werkzeugen lassen sich auch Ellipsen, Sterne und Spiralen erstellen:
 
-![Bild](pic/02inkscape.png)
+![Bild](/Foliencutter/pic/02inkscape.png)
 
 ### Bewegen, Größe ändern, Drehen
 Das am häufigsten verwendete Werkzeug in Inkscape ist das Auswahlwerkzeug. Klicke den obersten Knopf (mit dem Pfeil) in der Werkzeugleiste, oder das S. Nun kannst du jedes Objekt auf der Seite auswählen.
